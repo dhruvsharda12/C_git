@@ -1,0 +1,34 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+	int n=0,q,rem,sum,i,j=0,x;
+	while(1)
+	{
+		sum=0;
+		n++;
+		q=n;
+		j=0;
+		while(q!=0)
+		{
+			j++;
+			q/=10;
+		}
+		q=n;
+		while(q!=0)
+		{
+			rem=q%10;
+			i=1;
+			x=0;
+			while(x<j)
+			{
+				i*=rem;
+				x++;
+			}
+			sum+=i;
+			q/=10;
+		}
+		//printf("%d\n",n);
+		if(sum==n)printf("%d\n",sum);
+	}
+}
